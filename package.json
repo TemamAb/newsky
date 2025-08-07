@@ -1,0 +1,22 @@
+{
+  "name": "newsky",
+  "version": "1.0.0",
+  "description": "Cross-chain arbitrage flash loan app with gasless Biconomy integration",
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@biconomy/mexa": "^2.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "ethers": "^5.7.2",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
+  }
+}
